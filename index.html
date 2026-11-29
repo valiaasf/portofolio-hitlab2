@@ -1,128 +1,215 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="widht=device-width, initial-scale=1.0">
-    <title>Valia's Portofolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valia's Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
   </head>
-  <body style="margin:1%">
-    <header>
-      <table width="100%">
-        <tr>
-          <td>
-            <h1>Portofolio</h>
-          </td>
-          <td align="right">
-            <nav>
-              <a href="#herosection">Beranda</a> |
-              <a href="#about">Tentang Saya</a> |
-              <a href="#skill">Skill</a> |
-              <a href="#kontak">Kontak</a>
-            </nav>
-          </td>
-        </tr>
-      </table>
-      <hr>
+  <body class="body">
+    <header class="header">
+      <div class="header-bar">
+        <a href="#herosection">
+          <h1 class="header-title">valiasf.</h1>
+        </a>
+        <nav class="navbar">
+          <a class="nav-link" href="#herosection">Home</a>
+          <a class="nav-link" href="#aboutsection">About Me</a>
+          <a class="nav-link" href="#projects">Project</a>
+          <a class="nav-link" href="#skills">Skills</a>
+          <a class="nav-link" href="#contact">Contact</a>
+        </nav>
+      </div>
     </header>
 
-    <main>
-      <div id="herosection"> 
-        <table width="100%">
+    <main class="main">
+      <!-- HERO SECTION -->
+      <div id="herosection" class="hero-section"> 
+        <table class="hero-table" width="100%">
           <tr>
-            <td>
-              <h1>Hello, I'm Valia</h1>
-              <p><h1>Safakananda</h1></p>
-              <p><strong>I'm a Web Developer</strong></p>
-            </td>
-          
-           <!--FOTO HERO SECTION-->
-           <td align="right" valign="middle">
-            <img src="foto.jpg" alt="Foto profil Valia Safakananda" width="200">
+            <td class="hero-text">
+                <h1 class="hero-greeting">Hello, I'm Valia<br>
+                Safakananda</h1>
+              <p class="hero-description"><strong>I'm a Web Developer</strong></p>
+            
+
+              <!-- SOCIAL MEDIA ICONS -->
+              <div class="social-links">
+                <a href="https://www.linkedin.com/in/valia-safakananda-703897428/" target="_blank">
+                  <img src="LINKEDIN.png" alt="LinkedIn">
+                </a>
+                <a href="https://www.instagram.com/valiaasf/" target="_blank">
+                  <img src="IG.png" alt="Instagram">
+                </a>
+                <a href="https://github.com/valiaasf" target="_blank">
+                  <img src="GITHUB.png" alt="GitHub">
+                </a>
+                <a href="https://discord.gg/V7rDsPX2" target="_blank">
+                  <img src="DISCORD.png" alt="Discord">
+                </a>
+              </div>
+            </td> 
+
+           <!-- HERO SECTION PICT -->
+           <td class="hero-image-cell" align="right" valign="middle">
+            <img class="hero-image" src="VALIA NO BG CUTTING.png" alt="Profile Photo of Valia Safakananda" width="200">
            </td>
          </tr>
         </table>
-        <hr>
       </div> 
 
-      <div id="about">
-        <table width="50%">
+      <hr class="divider">
+
+      <!-- ABOUT SECTION -->
+      <div id="aboutsection" class="about-section">
+        <table class="about-table" width="50%">
           <tr>
-            <td>
-              <h2>Tentang Saya</h2>
-                <p>
-                  Halo, saya Valia Safakananda, mahasiswa Sistem Informasi di UIN Syarif Hidayatullah Jakarta.<br>
-                  Saya memiliki ketertarikan pada bidang teknologi dan desain. Saya senang mengeksplorasi
-                  hal-hal baru, mempelajari berbagai hal, serta mencoba mengembangkan ide menjadi
-                  sesuatu yang kreatif dan bermanfaat.
+            <td class="about-content">
+              <h2 class="about-title">About Me</h2>
+                <p class="about-description">
+                  Hi, I'm Valia Safakananda, an Information Systems student at UIN Jakarta who lives somewhere between clean code and pretty pixels, because technology and design are basically my lovlang. 
+                  When it comes to music, Daniel Caesar is my forever favorite artist, and his voice is the soundtrack to all my softest moods.🎧 Fuel-wise, I'm a certified chocolate and matcha addict, and honestly, I don't plan on seeking help [🍫🍵]. 
+                  I'm also a proud tifosi, which means my heart beats a little faster every time a Ferrari shows up 🏎️.  
+                  And when I'm not busy with all that, you'll find me happily being a Lee Jeno fan, because every girl needs a little extra sparkle in her life. Oh, and one more thing: I do NOT do hot weather, so please meet me with an iced matcha and a cold breeze. 
                 </p>
             </td>
           </tr>
         </table>
       </div> 
-      <hr>
 
-      <div id="skill">
-        <h2>Tabel Skill</h2>
-        <table border="1">
-          <thead>
-            <tr>
-              <th>No</th>
-              <th>Nama Skill</th>
-              <th>Tingkat Kemahiran</th>
+      <hr class="divider">
+
+      <!-- PROJECTS SECTION -->
+      <div id="projects" class="projects-section">
+        <h2 class="projects-title">Project</h2>
+
+        <div class="project-list">
+
+          <article class="project-card" tabindex="0">
+            <img class="project-img" src="VALIA SAFAKANANDA_SMA MUHAMMADIYAH SAWANGAN_Olympicad1_PDM DEPOK_2024.png" alt="Portfolio Website">
+            <div class="project-layer"></div>
+            <div class="project-info">
+              <h3 class="project-name">Poster</h3>
+              <p class="project-desc">Juara 3 Lomba Poster Tingkat Kota Depok pada ajang OLYMPICAD yang diselenggarakan oleh PDM Kota Depok.</p>
+              <a class="project-link" href="https://drive.google.com/drive/folders/1yVEWUY0IoDTjqpGOmTvPGhixhiB73oIM?usp=sharing" target="_blank" rel="noopener noreferrer">Explore</a>
+            </div>
+          </article>
+
+          <article class="project-card" tabindex="0">
+            <img class="project-img" src="pjt 3.jpg" alt="Proyek 2">
+            <div class="project-layer"></div>
+            <div class="project-info">
+              <h3 class="project-name">JHS Yearbook </h3>
+              <p class="project-desc">Tim Editor dalam pembuatan buku tahunan SMP.</p>
+              <a class="project-link" href="https://drive.google.com/drive/folders/1yVEWUY0IoDTjqpGOmTvPGhixhiB73oIM?usp=sharing" target="_blank" rel="noopener noreferrer">Explore</a>
+            </div>
+          </article>
+
+          <article class="project-card" tabindex="0">
+            <img class="project-img" src="pjt 2.png" alt="Proyek 3">
+            <div class="project-layer"></div>
+            <div class="project-info">
+              <h3 class="project-name">Website Portfolio</h3>
+              <p class="project-desc">Website portofolio pribadi yang berisi informasi.</p>
+              <a class="project-link" href="https://github.com/username-kamu/nama-repo" target="_blank" rel="noopener noreferrer">Explore</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <hr class="divider">
+
+      <!-- SKILLS SECTION -->
+      <div id="skills" class="skills-section">
+        <h2 class="skills-title">Skills Table</h2>
+        <table class="skills-table">
+          <thead class="skills-thead">
+            <tr class="skills-row">
+              <th class="skills-th">No</th>
+              <th class="skills-th">Skills Name</th>
+              <th class="skills-th">Proficiency Level</th>
             </tr>
           </thead>
-          <tbody>
-            <tr>
-              <td>1</td>
-              <td>HTML</td>
-              <td>Basic</td>
+          <tbody class="skills-tbody">
+            <tr class="skills-row">
+              <td class="skills-no">1</td>
+              <td class="skills-name">HTML</td>
+              <td class="skills-level">Basic</td>
             </tr>
-            <tr>
-              <td>2</td>
-              <td>CSS</td>
-              <td>Basic</td>
+            <tr class="skills-row">
+              <td class="skills-no">2</td>
+              <td class="skills-name">CSS</td>
+              <td class="skills-level">Basic</td>
             </tr>
-            <tr>
-              <td>3</td>
-              <td>C/C++</td>
-              <td>Basic</td>
+            <tr class="skills-row">
+              <td class="skills-no">3</td>
+              <td class="skills-name">C/C++</td>
+              <td class="skills-level">Basic</td>
             </tr>
-            <tr>
-              <td>4</td>
-              <td>Git &amp; GitHub</td>
-              <td>Basic</td>
+            <tr class="skills-row">
+              <td class="skills-no">4</td>
+              <td class="skills-name">Git &amp; GitHub</td>
+              <td class="skills-level">Basic</td>
             </tr>
           </tbody>
         </table>
       </div>
 
-      <hr>
+      <hr class="divider">
 
-      <div id="kontak">
-        <h2>Form Kontak</h2>
-        <form action="#" method="post">
-          <p>
-            <label for="nama">Nama:</label><br>
-            <input type="text" id="nama" name="nama" required>
-          </p>
-          <p>
-            <label for="email">Email:</label><br>
-            <input type="email" id="email" name="email" required>
-          </p>
-          <p>
-            <label for="pesan">Pesan:</label><br>
-            <textarea id="pesan" name="pesan" rows="5" cols="40" required></textarea>
-          </p>
-          <button type="submit">Submit</button>
+      <!-- CONTACT SECTION -->
+      <div id="contact" class="contact-section">
+        <h2 class="contact-title">
+          <img class="title-icon" src="EMAIL WH BTN.png" alt="">
+          Contact
+        </h2>
+
+        <form class="contact-form" action="#" method="post">
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="name">
+                <img class="form-icon" src="PEOPLE BTN.png" alt="">
+                Name
+              </label>
+              <input class="form-input" type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="email">
+                <img class="form-icon" src="EMAIL BTN.png" alt="">
+                Email
+              </label>
+              <input class="form-input" type="email" id="email" name="email" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="message">
+              <img class="form-icon" src="MESSAGE BTN.png" alt="">
+              Message
+            </label>
+            <textarea class="form-input" id="message" name="message" rows="5" required></textarea>
+          </div>
+
+          <button class="button submit" type="submit">Send Message</button>
+
         </form>
       </div>
 
     </main>
 
-    <hr>
+    <hr class="divider">
 
-    <footer>
-      <p>&copy; 2026 Valia Safakananda</p>
+    <footer class="footer">
+      <p class="footer-text">&copy; 2026 Valia Safakananda</p>
     </footer>
 
   </body>
